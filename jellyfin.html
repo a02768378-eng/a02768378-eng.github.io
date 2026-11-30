@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Jellyfin App Guide: Features, Setup & Compatibility | MovieNova</title>
+  <meta name="description" content="Learn about Jellyfin features, personal media libraries, supported devices, server setup, compatibility, and privacy considerations.">
+
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark">M</span>
+    <span>Movie<span class="red">Nova</span></span>
+  </a>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="apps.html">Apps</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="article-hero">
+    <div class="container">
+      <p class="eyebrow">APP GUIDE & INFORMATION</p>
+
+      <h1>Jellyfin App Guide: Features, Setup and Compatibility</h1>
+
+      <p>
+        Managing a personal collection of movies, television shows,
+        music, and other media can become difficult when everything
+        is stored in different places. Jellyfin offers a way to organize
+        a personal media library and access it through compatible devices.
+        This guide explains its main features, how its server system works,
+        and what users should know before getting started.
+      </p>
+
+      <p class="article-meta">
+        MovieNova • App Guide • Updated November 2026
+      </p>
+    </div>
+  </section>
+
+  <section class="article-content container">
+
+    <h2>1. What Is Jellyfin?</h2>
+
+    <p>
+      Jellyfin is a free and open-source media server platform.
+      It helps users organize and access their own media collections,
+      including movies, television shows, music, and photos.
+    </p>
+
+    <p>
+      Unlike a typical subscription streaming service, Jellyfin
+      is designed around a personal media library. Users provide
+      their own media files and configure a server that makes
+      the library available to supported applications and devices.
+    </p>
+
+    <p>
+      Jellyfin is also known for giving users control over their
+      media setup. Its open-source approach allows the community
+      to contribute to development and improvements.
+    </p>
+
+    <h2>2. How Does Jellyfin Work?</h2>
+
+    <p>
+      Jellyfin uses a server-and-client system. The server manages
+      the media library, while compatible client applications
+      provide an interface for browsing and playing supported content.
+    </p>
+
+    <p>
+      The server scans selected media folders and organizes
+      available information into a library. Depending on the
+      configuration, it can identify titles and display details
+      such as descriptions, artwork, and other metadata.
+    </p>
+
+    <p>
+      Once the server is configured, compatible devices on the
+      network can connect to it. Remote access may also be
+      configured, but it requires careful attention to security
+      and network settings.
+    </p>
+
+    <h2>3. Main Features of Jellyfin</h2>
+
+    <h3>Personal Media Library</h3>
+
+    <p>
+      Jellyfin provides a central place to organize personal
+      media collections. Users can create separate libraries
+      for movies, television shows, music, and photos.
+    </p>
+
+    <h3>Open-Source Platform</h3>
+
+    <p>
+      Jellyfin is developed as an open-source project.
+      This means its source code is available for review,
+      and contributors can participate in improving the software.
+    </p>
+
+    <h3>Multiple Device Support</h3>
+
+    <p>
+      Jellyfin offers clients for different platforms,
+      allowing users to access their media library from
+      compatible computers, phones, televisions, and
+      other supported devices.
+    </p>
+
+    <h3>Media Organization</h3>
+
+    <p>
+      The platform can display media information such as
+      titles, descriptions, artwork, seasons, and episodes.
+      This makes a personal collection easier to browse
+      than a collection of unorganized files.
+    </p>
+
+    <h3>User Profiles</h3>
+
+    <p>
+      Jellyfin supports multiple user accounts. A server
+      administrator can manage accounts and configure
+      access to available libraries.
+    </p>
+
+    <h3>Subtitle Support</h3>
+
+    <p>
+      Supported subtitle formats can be used with compatible
+      media files and playback clients. The exact experience
+      depends on the file, client application, and configuration.
+    </p>
+
+    <h3>Playback and Transcoding</h3>
+
+    <p>
+      Jellyfin can direct-play compatible media or convert
+      content when a device cannot handle the original format.
+      This process is called transcoding.
+    </p>
+
+    <p>
+      Transcoding requirements depend on the media format,
+      playback device, server hardware, and selected quality.
+    </p>
+
+    <h2>4. Jellyfin Server and Client Explained</h2>
+
+    <p>
+      One important thing to understand about Jellyfin is
+      the difference between its server and client applications.
+    </p>
+
+    <h3>Jellyfin Server</h3>
+
+    <p>
+      The server is the main part of the setup. It manages
+      media files, user accounts, library information,
+      and connections from compatible clients.
+    </p>
+
+    <h3>Jellyfin Client</h3>
+
+    <p>
+      A client is the application used to connect to the server.
+      It provides the interface for browsing libraries and
+      playing available media.
+    </p>
+
+    <p>
+      A client by itself does not automatically include
+      a personal media collection. Users need access to
+      a configured Jellyfin server.
+    </p>
+
+    <h2>5. Supported Devices and Compatibility</h2>
+
+    <p>
+      Jellyfin supports a range of platforms, although
+      the available client features can vary between devices.
+    </p>
+
+    <ul>
+      <li>
+        <strong>Windows:</strong> Server software and
+        compatible client options are available.
+      </li>
+
+      <li>
+        <strong>macOS:</strong> Compatible server and
+        client options can be used on supported systems.
+      </li>
+
+      <li>
+        <strong>Linux:</strong> Jellyfin provides server
+        support for several Linux environments.
+      </li>
+
+      <li>
+        <strong>Android:</strong> Mobile clients allow
+        access to a configured media server.
+      </li>
+
+      <li>
+        <strong>Android TV:</strong> A TV-friendly client
+        is available for compatible devices.
+      </li>
+
+      <li>
+        <strong>Web Browser:</strong> Users can access
+        the Jellyfin interface through a supported browser.
+      </li>
+
+      <li>
+        <strong>Other Devices:</strong> Additional clients
+        and integrations may be available depending on
+        the device and platform.
+      </li>
+    </ul>
+
+    <p>
+      Before installing, check the official Jellyfin
+      documentation for current platform requirements
+      and compatible client options.
+    </p>
+
+    <h2>6. Is Jellyfin Free?</h2>
+
+    <p>
+      Jellyfin is a free and open-source platform.
+      Its main software does not require a standard
+      monthly subscription to use.
+    </p>
+
+    <p>
+      However, running a personal media server may
+      involve other costs. These can include computer
+      hardware, storage drives, electricity, and network
+      equipment.
+    </p>
+
+    <p>
+      Users should also remember that Jellyfin is
+      intended to organize and access media they
+      are authorized to use. The platform does not
+      provide a free catalog of commercial movies
+      or television shows.
+    </p>
+
+    <h2>7. Organizing Your Media Library</h2>
+
+    <p>
+      A well-organized media folder structure can make
+      the Jellyfin experience easier. Clear file names
+      and separate folders help the server identify
+      content more accurately.
+    </p>
+
+    <h3>Separate Media Categories</h3>
+
+    <p>
+      Keeping movies, television shows, and music
+      in separate folders makes library management
+      more straightforward.
+    </p>
+
+    <h3>Use Clear File Names</h3>
+
+    <p>
+      Consistent file names can help Jellyfin match
+      media with the correct information. Unclear
+      names may result in incorrect or missing metadata.
+    </p>
+
+    <h3>Review Library Information</h3>
+
+    <p>
+      After adding media, review the displayed titles
+      and descriptions. Correcting mismatched information
+      can make the library more useful and easier to browse.
+    </p>
+
+    <!-- PART 2 WILL CONTINUE WITH INSTALLATION, SETUP,
+         TROUBLESHOOTING, PRIVACY, FAQ AND FINAL THOUGHTS -->
+
+  </section>
+
+</main>
+
+</body>
+</html>
