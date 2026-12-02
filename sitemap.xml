@@ -1,67 +1,64 @@
 
-<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
     <loc>https://a02768378-eng.github.io/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
   </url>
 
   <url>
     <loc>https://a02768378-eng.github.io/apps.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://a02768378-eng.github.io/netflix.html</loc>
+  </url>
+
+  <url>
+    <loc>https://a02768378-eng.github.io/prime-video.html</loc>
+  </url>
+
+  <url>
+    <loc>https://a02768378-eng.github.io/disney-plus.html</loc>
   </url>
 
   <url>
     <loc>https://a02768378-eng.github.io/spotify.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://a02768378-eng.github.io/youtube.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://a02768378-eng.github.io/mx-player.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://a02768378-eng.github.io/vlc.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://a02768378-eng.github.io/kmplayer.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://a02768378-eng.github.io/potplayer.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://a02768378-eng.github.io/kodi.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://a02768378-eng.github.io/plex.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://a02768378-eng.github.io/emby.html</loc>
+  </url>
+
+  <url>
+    <loc>https://a02768378-eng.github.io/stremio.html</loc>
   </url>
 
 </urlset>
